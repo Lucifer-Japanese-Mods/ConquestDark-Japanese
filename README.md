@@ -5,9 +5,6 @@
 Steam版『Conquest Dark』の文章を日本語で表示する、無料の非公式Modです。
 開発元・販売元とは関係なく、公認や動作の保証を受けたものでもありません。
 
-公式の翻訳は、2027年の初めごろに予定されています（2026年12月、開発者の発言）。
-公式の日本語が出たら、このModを外して公式版をお使いください。
-
 - **確認したゲームの版:** 0.22.0（Windows / Steam）
 - **作者:** Lucretia（Steamの表示名）
 - **ダウンロード:** [最新版はこちら](https://github.com/Lucifer-Japanese-Mods/ConquestDark-Japanese/releases/latest)
