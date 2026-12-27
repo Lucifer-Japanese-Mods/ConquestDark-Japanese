@@ -1,8 +1,8 @@
 # Conquest Dark 日本語化Mod（非公式）
 
-*Unofficial Japanese translation patch for Conquest Dark. Free, non-commercial. [English summary](#english-summary)*
+*Unofficial Japanese translation patch for Conquest Dark. [English summary](#english-summary)*
 
-Steam版『Conquest Dark』の文章を日本語で表示する、無料の非公式Modです。
+Steam版『Conquest Dark』の文章を日本語で表示する、非公式Modです。
 開発元・販売元とは関係なく、公認や動作の保証を受けたものでもありません。
 
 - **確認したゲームの版:** 0.22.0（Windows / Steam）
@@ -83,11 +83,11 @@ Steam Deck / Linux では確認していません。
 BepInEx（LGPL-2.1）、UnityDoorstop（LGPL-2.1）、Il2CppInterop（LGPL-3.0）、XUnity.AutoTranslator（MIT）、TerraFX.Interop.Windows（MIT）を同梱しています。
 詳しい表記とライセンスの全文は、ZIPの `data\payload\ConquestDark_JP` にあります。
 
-『Conquest Dark』の権利は、それぞれの権利者にあります。このModに寄付や支払いは必要ありません。
+『Conquest Dark』の権利は、それぞれの権利者にあります。
 
 ## English summary
 
-A free, unofficial Japanese translation patch for the Steam version of Conquest Dark (tested on 0.22.0, Windows).
+An unofficial Japanese translation patch for the Steam version of Conquest Dark (tested on 0.22.0, Windows).
 It is not affiliated with, or endorsed by, the developer or the publisher.
 
 - Uses BepInEx and XUnity.AutoTranslator to replace on-screen English text. Original game files are not modified.
