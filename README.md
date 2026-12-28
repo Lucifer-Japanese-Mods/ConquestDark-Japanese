@@ -1,21 +1,22 @@
-# Conquest Dark 日本語化Mod（非公式）
+# Disfigure 日本語化Mod（非公式）
 
-*Unofficial Japanese translation patch for Conquest Dark. [English summary](#english-summary)*
+*Unofficial Japanese translation patch for Disfigure. [English summary](#english-summary)*
 
-Steam版『Conquest Dark』の文章を日本語で表示する、非公式Modです。
-開発元・販売元とは関係なく、公認や動作の保証を受けたものでもありません。
+Steam版『Disfigure』の文章を日本語で表示する、非公式Modです。
+公式Discordで許可をいただいて公開していますが、開発元が作ったものではなく、動作の保証もありません。
 
-- **確認したゲームの版:** 0.22.0（Windows / Steam）
+- **確認したゲームの版:** Steam版 Windows（ビルド 26906167）
 - **作者:** Lucretia（Steamの表示名）
-- **ダウンロード:** [最新版はこちら](https://github.com/Lucifer-Japanese-Mods/ConquestDark-Japanese/releases/latest)
-  （`ConquestDark_JP_v○○.zip` を選んでください。`Source code` ではありません）
+- **ダウンロード:** [最新版はこちら](https://github.com/Lucifer-Japanese-Mods/Disfigure-Japanese/releases/latest)
+  （`Disfigure_JP_v○○.zip` を選んでください。`Source code` ではありません）
 
 ## 特徴
 
 - ZIPを展開して、`日本語化をインストール.bat` を実行するだけで入ります
-- `日本語化を削除.bat` で、いつでも英語に戻せます
-- ゲーム本体のファイルは書き換えません。表示される直前の英文を日本語に差し替えます
-- 翻訳データを外部の翻訳サービスへ送ることはありません
+- `日本語化を削除.bat` で、いつでも元に戻せます
+- BepInExなどの追加の部品は要りません
+- インターネットへの通信はしません
+- 確認していない版のゲームには何もせず、止まってお知らせします
 
 ## 入れ方
 
@@ -23,75 +24,67 @@ Steam版『Conquest Dark』の文章を日本語で表示する、非公式Mod�
 2. ZIPを右クリックして「すべて展開」します。場所はどこでもかまいません。
 3. 展開したフォルダの `日本語化をインストール.bat` をダブルクリックします。ゲームの場所は自動で探します。
 4. 「日本語化が終わりました」と出たら、Steamからゲームを起動します。
+5. メインメニューの左下にある「Language」を、「言語: 日本語」になるまで切り替えます。
 
 > [!IMPORTANT]
-> 最初の起動は、準備に数分かかることがあります。画面が出るまで閉じずに待ってください。
-> このとき、BepInExが使う部品を `https://unity.bepinex.dev` から自動で取り寄せるため、インターネット接続が必要です。
+> ゲーム内の「中国語」を日本語に置き換えています。日本語化している間、中国語は選べません。英語は今までどおり選べます。
 
 「WindowsによってPCが保護されました」と出ることがあります。このページから入手したことを確かめ、よければ「詳細情報」→「実行」を押してください。
-
-### 入れる前に
-
-このModはセーブデータを書き換えませんが、念のため控えを取ることをおすすめします。
-次のフォルダを、別の場所へコピーしてください。
-
-```text
-%USERPROFILE%\AppData\LocalLow\Eldritch Sword Games\Conquest Dark\Saves
-```
 
 ## 外し方
 
 1. ゲームを終了します。
 2. `日本語化を削除.bat` をダブルクリックします（展開したフォルダか、ゲームのフォルダにあります）。
-3. 消すものの一覧が出るので、`Y` を入力してEnterを押します。
+3. 内容を確かめて、`Y` を入力してEnterを押します。
 
-ゲーム本体とセーブデータは消えません。
+Steamの「ゲームファイルの整合性を確認」でも元に戻せます。
+
+## このModがすること
+
+- `data.unity3d` と `global-metadata.dat` の2つを、あなたのPCの中で日本語版に作り変えます
+- 元のファイルの控えを、ゲームのフォルダの `Disfigure_JP` に保存します（空き容量が約600MB必要です）
+- セーブデータには触れません
+- 配布しているZIPに、ゲームのファイルは入っていません
 
 ## 日本語にしているもの・英語のままにしているもの
 
 | 日本語 | 英語のまま |
 |---|---|
-| メニュー、ボタン、ガイド | 種族名、クラス名、人物名、ボス名 |
-| 効果の説明、能力値 | 武器、防具、アーティファクトなどの固有の名前 |
-| 偉業 | アビリティ名、ルーン名、ルーンワード名 |
-| 物語や引用の文 | 地名、勢力名、Soul Fragment類 |
+| メニュー、ボタン | アップグレード名、パーク名、MUTATION名 |
+| 効果や武器の説明、能力値 | 武器名、状態異常名 |
+| クエストの説明 | クエスト名 |
 
-名前を英語のままにしているのは、海外の攻略情報やビルドと見比べやすくするためです。訳し忘れではありません。
+名前を英語のままにしているのは、海外の攻略情報と見比べやすくするためです。訳し忘れではありません。
 
 ## 困ったとき
 
-| 症状 | 確かめること |
+| 症状 | 対処 |
 |---|---|
-| 英語のまま | `winhttp.dll` が `Conquest Dark.exe` と同じ場所にあるか |
-| 初回の準備に失敗する | [この部品](https://unity.bepinex.dev/libraries/6000.3.29.zip)をブラウザで保存し、展開せずに `BepInEx\unity-libs` へ入れて起動し直す |
-| 文字が四角になる、出ない | Windowsの「設定」→「システム」→「オプション機能」で、日本語の補助フォントを追加する |
-| 一部だけ英語 | 名前はわざと英語のままです。ゲームの更新で増えた文も、Modを更新するまでは英語で出ます |
-| ほかのModが入っている | 壊さないように、インストールを中止します |
+| 英語のまま | メインメニュー左下の「Language」を「言語: 日本語」に切り替える |
+| 更新で日本語が消えた | もう一度インストールする |
+| 「対応していない版か、すでに書き換えられたゲーム」と出る | Steamの「ゲームファイルの整合性を確認」のあとで、もう一度実行する。それでも出るときは、新しい版の日本語化をお待ちください |
+| ゲームが起動しない | 日本語化を外すか、「ゲームファイルの整合性を確認」をする |
 
-Steam Deck / Linux では確認していません。
+Steam Deck / Linux と、マルチプレイでの動作は確認していません。
 
-ゲームの更新後に不具合が出たら、**まず日本語化を外して**、直るかどうかを確かめてください。
-このModを入れた状態の不具合は、ゲームの開発元ではなく、このページの [Issues](https://github.com/Lucifer-Japanese-Mods/ConquestDark-Japanese/issues) へお知らせください。
+このModを入れた状態の不具合は、ゲームの開発元ではなく、このページの [Issues](https://github.com/Lucifer-Japanese-Mods/Disfigure-Japanese/issues) へお知らせください。
 
 ## 翻訳について
 
 翻訳にはAI（Claude）を使い、ゲームの画面で確かめながら直しています。
 おかしな訳を見つけたら、画面のスクリーンショットを付けて Issues へお知らせください。
 
-## 使っている部品
-
-BepInEx（LGPL-2.1）、UnityDoorstop（LGPL-2.1）、Il2CppInterop（LGPL-3.0）、XUnity.AutoTranslator（MIT）、TerraFX.Interop.Windows（MIT）を同梱しています。
-詳しい表記とライセンスの全文は、ZIPの `data\payload\ConquestDark_JP` にあります。
-
-『Conquest Dark』の権利は、それぞれの権利者にあります。
+『Disfigure』の権利は、権利者にあります。
 
 ## English summary
 
-An unofficial Japanese translation patch for the Steam version of Conquest Dark (tested on 0.22.0, Windows).
-It is not affiliated with, or endorsed by, the developer or the publisher.
+An unofficial Japanese translation patch for the Steam version of Disfigure (tested on Windows, build 26906167).
+Shared with permission given on the official Discord. It is not made, endorsed, or supported by the developer.
 
-- Uses BepInEx and XUnity.AutoTranslator to replace on-screen English text. Original game files are not modified.
-- Names (races, classes, bosses, items, abilities, runes, places) are intentionally kept in English.
+- Replaces the in-game Chinese text with Japanese. English stays available.
+- The download contains only the translation and a small patcher. No game files are redistributed; two files are converted on the player's own PC, with a backup.
+- It does nothing on a game version it has not been tested with. Multiplayer has not been tested.
+- Names (upgrades, weapons, perks, mutations, status effects, quests) are intentionally kept in English.
 - The translation was made with the help of AI (Claude) and checked in the game.
 - Install: extract the ZIP and run `日本語化をインストール.bat`. Uninstall: run `日本語化を削除.bat`.
 - Please report problems with this patch here, not to the game's developer.
